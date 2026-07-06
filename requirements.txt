@@ -8,3 +8,4 @@ pandas
 numpy
 openpyxl
 streamlit
+reportlab==4.4.3
