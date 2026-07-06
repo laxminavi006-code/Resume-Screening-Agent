@@ -86,7 +86,7 @@ Resume-Screening-Agent/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Resume-Screening-Agent.git
+git clone https://github.com/laxminavi006-code/Resume-Screening-Agent.git
 cd Resume-Screening-Agent
 ```
 
