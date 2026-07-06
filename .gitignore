@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+.env
+
+__pycache__/
+*.pyc
+
+temp/
+output/
+outputs/
+
+.DS_Store
+Thumbs.db

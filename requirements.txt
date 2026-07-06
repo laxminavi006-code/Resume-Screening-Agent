@@ -1,0 +1,10 @@
+sentence-transformers
+scikit-learn
+groq
+python-dotenv
+pdfplumber
+python-docx
+pandas
+numpy
+openpyxl
+streamlit

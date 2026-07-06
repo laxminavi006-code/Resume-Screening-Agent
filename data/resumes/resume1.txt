@@ -1,0 +1,12 @@
+John Doe
+
+Skills:
+Python
+SQL
+Java
+
+Education:
+B.Tech Computer Science
+
+Experience:
+2 years software developer
